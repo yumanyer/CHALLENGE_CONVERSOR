@@ -1,0 +1,34 @@
+{
+  "imagen": {
+    "dispositivo": "Cerradura de seguridad inteligente",
+    "componentes": [
+      {
+        "tipo": "Panel de contraseña numérica",
+        "descripcion": "Un panel con teclas numéricas del 0 al 9, junto con los símbolos '*' y '#'."
+      },
+      {
+        "tipo": "Lector de huella dactilar",
+        "descripcion": "Lector de huella dactilar ubicado en el centro de la cerradura para acceder mediante la huella."
+      },
+      {
+        "tipo": "Marcador de tarjeta",
+        "descripcion": "Ranura para insertar tarjetas de proximidad o tarjetas inteligentes."
+      },
+      {
+        "tipo": "Logo",
+        "descripcion": "Logo de la marca 'Security AR' ubicado en la parte inferior de la cerradura."
+      },
+      {
+        "tipo": "Manija",
+        "descripcion": "Una manija de puerta convencional para abrir la cerradura manualmente después de autenticar el acceso."
+      }
+    ],
+    "caracteristicas_adicionales": [
+      "Acceso multifuncional con huella dactilar, contraseña numérica y tarjeta de proximidad.",
+      "Diseño moderno y minimalista en color negro con detalles en el logo de la marca.",
+      "Ubicada en una puerta de madera, con un fondo visible que sugiere un ambiente interior moderno."
+    ],
+    "referencia": "Imagen referencial de un producto de seguridad.",
+    "entorno": "Interior de una casa o oficina con un fondo desenfocado, posiblemente un área de sala o recibidor."
+  }
+}
