@@ -8,11 +8,14 @@ public class ConversorController {
 
     private CallApi api = new CallApi();
 
-    public double convertir(String from, String to, double value) {
-        double rate = api.obtenerConversion(from, to);
+    public double convertir(String moneda1, String moneda2, double value) {
+        double rate = api.obtenerConversion(moneda1, moneda2);
+        
         System.out.println("Valor de la mondeda: " + rate);
         return value * rate;
     }
+
+
 
 
 
