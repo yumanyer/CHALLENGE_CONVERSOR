@@ -12,13 +12,13 @@ public class ConversorUI extends JFrame {
     private JComboBox<String> comboFrom; // Moneda origen
     private JComboBox<String> comboTo;   // Moneda destino
     private JTextField inputAmount;      // Monto a convertir
-    private JTextField inputTo;          // Monto a convertir
+    private JTextField inputTo;          // Monto convertido
 
 
 
     public ConversorUI() {
 
-        // -------------------- CONFIGURACIÓN DE LA VENTANA --------------------
+        //  CONFIGURACIÓN DE LA VENTANA 
         setTitle("Conversor de Monedas");
         setSize(1000, 650);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -29,19 +29,19 @@ public class ConversorUI extends JFrame {
         GridBagConstraints gbc = new GridBagConstraints();
         gbc.insets = new Insets(10, 10, 10, 10);
 
-        // -------------------- TÍTULO --------------------
+        //  TÍTULO 
         JLabel title = new JLabel("Conversor de Monedas", SwingConstants.CENTER);
         title.setFont(new Font("Arial", Font.BOLD, 22));
         add(title, BorderLayout.NORTH);
 
-        // -------------------- COMBO 'FROM' --------------------
+        //  COMBO FROM 
         gbc.gridx = 0;
         gbc.gridy = 0;
-        comboFrom = new JComboBox<>(new String[] {"USD", "EUR", "ARS", "BRL"});
+        comboFrom = new JComboBox<>(new String[] {"USD", "EUR", "ARS", "BRL", "CLP", "MXN", "PEN", "UYU", });
         comboFrom.setPreferredSize(new Dimension(75, 30));
         panel.add(comboFrom, gbc);
 
-        // -------------------- CAMPO 'AMOUNT' --------------------
+        //  CAMPO AMOUNT 
         gbc.gridx = 1;
         gbc.gridy = 0;
         inputAmount = new JTextField();
@@ -49,30 +49,33 @@ public class ConversorUI extends JFrame {
         inputAmount.setText("Insertar monto a convertir");
         PlaceholderHelper.setPlaceholder(inputAmount, "Insertar monto a convertir");
         panel.add(inputAmount, gbc);
-        // -------------------- COMBO 'TO' --------------------
+
+
+        //  COMBO TO
         gbc.gridx = 0;
         gbc.gridy = 1;
-        comboTo = new JComboBox<>(new String[] {"USD", "EUR", "ARS", "BRL"});
+        comboTo = new JComboBox<>(new String[] {"USD", "EUR", "ARS", "BRL", "CLP", "MXN", "PEN", "UYU", });
         comboTo.setPreferredSize(new Dimension(75, 30));
         panel.add(comboTo, gbc);
 
-        // -------------------- CAMPO 'TO' --------------------
+        //  CAMPO TO
         gbc.gridx = 1;
         gbc.gridy = 1;  // Cambié la fila para que no se solapen
         inputTo = new JTextField();
         inputTo.setPreferredSize(new Dimension(200, 30));
         inputTo.setText("Resultado");
+        inputTo.setEditable(false);
         PlaceholderHelper.setPlaceholder(inputTo, "Resultado");
         panel.add(inputTo, gbc);
 
-        // -------------------- BOTÓN 'CONVERTIR' --------------------
+        //  BOTÓN CONVERTIR
         gbc.gridx = 1;
         gbc.gridy = 2; // Cambié la fila para que no se solapen
         JButton convertirButton = new JButton("Convertir");
         convertirButton.setPreferredSize(new Dimension(200, 30));
         panel.add(convertirButton, gbc);
 
-        // -------------------- EVENTO DEL BOTÓN --------------------
+        //  EVENTO DEL BOTÓN 
         convertirButton.addActionListener(e -> convertir());
         add(panel);
         setVisible(true);
@@ -80,7 +83,7 @@ public class ConversorUI extends JFrame {
 
 
 
-    // -------------------- MÉTODO DE CONVERSIÓN --------------------
+    //  MÉTODO DE CONVERSIÓN 
     private void convertir() {
 
         ConversorController controller = new ConversorController();

@@ -47,10 +47,10 @@ public class CallApi {
             
             JsonObject json = JsonParser.parseString(resp.body()).getAsJsonObject();
             JsonObject conversionRates = json.getAsJsonObject("conversion_rates");
-            //System.out.println( "aca estan las converison" + conversionRates);
+
             double rate = conversionRates.get(moneda2).getAsDouble();
-            System.out.println( "aca esta el rate que es la conversion" + rate);
-            return rate;
+            System.out.println( "aca esta el rate que es la conversion: " + rate);
+            return rate ;
 
         } catch (Exception e) {
             System.out.println("Error al realizar la solicitud: " + e.getMessage());
